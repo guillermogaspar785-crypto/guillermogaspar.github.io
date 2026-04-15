@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para vos</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Dancing+Script&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+    text-align: center;
+    background: black;
+    overflow-x: hidden;
+}
+
+.hearts {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.heart {
+    position: absolute;
+    color: red;
+    animation: float 6s linear infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(100vh); opacity: 1; }
+    100% { transform: translateY(-10vh); opacity: 0; }
+}
+
+header {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* TÍTULO */
+h2.titulo-romantico {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* TEXTO CARTA */
+.romantico p {
+    font-family: 'Dancing Script', cursive;
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+.romantico, .poema {
+    padding: 40px;
+    max-width: 700px;
+    margin: auto;
+}
+
+.poema {
+    font-style: italic;
+    white-space: pre-line;
+    border-left: 3px solid purple;
+}
+
+/* 📸 CENTRAR IMÁGENES */
+.contenedor-img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenedor-img img {
+    width: 300px;
+    display: none;
+    border-radius: 15px;
+}
+
+.contenedor-img img.activa {
+    display: block;
+}
+
+button {
+    padding: 10px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    background: purple;
+    color: white;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🎧 MÚSICA -->
+<audio id="musica" src="musica.mp3" loop></audio>
+
+<div class="hearts" id="hearts"></div>
+
+<header>
+    <h1>Para vos ❤️</h1>
+</header>
+
+<section class="romantico">
+
+<h2 class="titulo-romantico">♡ OUR FIRST MONTH TOGETHER ♡<br>…and just the beginning ✨</h2>
+
+<p>
+Ya pasó un mes desde que estamos juntos, amor…<br><br>
+
+Y la verdad, todo esto se sintió distinto, especial.<br><br>
+
+No voy a negar que tuvimos momentos difíciles,<br>
+pero lo importante es que supimos quedarnos,<br>
+elegirnos incluso ahí…<br>
+y eso dice mucho de nosotros.<br><br>
+
+Te amo no solo por cómo sos conmigo,<br>
+sino porque, incluso en lo simple,<br>
+me hacés sentir que valgo la pena.<br><br>
+
+Con vos aprendí que amar no es perfecto,<br>
+pero que aun así puede ser real,<br>
+profundo… y sincero.<br><br>
+
+Ante mis ojos, sos perfectamente imperfecta,<br>
+y eso es lo que más me gusta de vos.<br><br>
+
+Quiero que esto no sea algo pasajero,<br>
+quiero que sea algo que crezca,<br>
+que se construya con el tiempo…<br><br>
+
+Quiero vivir todo lo que venga,<br>
+descubrir el mundo, sentirlo,<br>
+pero siempre con vos al lado,<br>
+sosteniendo tu mano.<br><br>
+
+Porque si voy a elegir un lugar en este mundo,<br>
+prefiero que sea donde estés vos.<br><br>
+
+Igual… te amo más a vos jj 💙<br><br>
+
+Feliz primer mes juntos, amorcito.<br>
+Espero que este regalo te haga sentir<br>
+aunque sea un poco de todo lo que sos para mí.
+</p>
+
+</section>
+
+<section class="poema">
+╔═══ஓ๑♡๑ஓ═══╗
+✧ 𝒮𝒾𝓂𝓅𝓁𝑒𝓂𝑒𝓃𝓉𝑒 𝑒𝓈 𝑒𝓁𝓁𝒶 ✧
+╚═══ஓ๑♡๑ஓ═══╝
+☾ ❦ ☾
+𝑬𝒍 𝒅𝒆𝒔𝒕𝒊𝒏𝒐 𝒄𝒐𝒎𝒐 𝒃𝒖𝒆𝒏 𝒐𝒃𝒓𝒂𝒅𝒐𝒓 🧭✨
+𝒍𝒂 𝒑𝒖𝒔𝒐 𝒆𝒏 𝒎𝒊 𝒄𝒂𝒎𝒊𝒏𝒐, 𝒚𝒐 𝒒𝒖𝒆 𝒎𝒆 𝒆𝒏𝒄𝒐𝒏𝒕𝒓𝒂𝒃𝒂
+𝒑𝒆𝒓𝒅𝒊𝒅𝒐 𝒂𝒍 𝒃𝒐𝒓𝒅𝒆 𝒅𝒆𝒍 𝒂𝒃𝒊𝒔𝒎𝒐. 🌌
+𝑨𝒑𝒂𝒓𝒆𝒄𝒊ó 𝒆𝒍𝒍𝒂 𝒂𝒈𝒂𝒓𝒓á𝒏𝒅𝒐𝒎𝒆 𝒍𝒂 𝒎𝒂𝒏𝒐 🤝
+𝒚 𝒂𝒃𝒓𝒂𝒛á𝒏𝒅𝒐𝒎𝒆 𝒄𝒐𝒏 𝒆𝒔𝒆 𝒄𝒂𝒍𝒐𝒓 𝒄á𝒍𝒊𝒅𝒐 🤍🔥
+𝒊𝒏𝒊𝒈𝒖𝒂𝒍𝒂𝒃𝒍𝒆, 𝒔𝒊𝒎𝒑𝒍𝒆 𝒑𝒆𝒓𝒐 𝒓𝒆𝒄𝒐𝒏𝒇𝒐𝒓𝒕𝒂𝒏𝒕𝒆.
+𝑼𝒏 𝒄𝒂𝒍𝒐𝒓 𝒕𝒂𝒏 𝒏𝒂𝒕𝒖𝒓𝒂𝒍 🌿
+𝒒𝒖𝒆 𝒃𝒐𝒓𝒓𝒂 𝒕𝒐𝒅𝒂 𝒑𝒓𝒆𝒎𝒊𝒔𝒄𝒖𝒂
+𝒂𝒑𝒂𝒓𝒊𝒄𝒊ó𝒏 𝒅𝒆 𝒕𝒐𝒅𝒐 𝒎𝒂𝒍 𝒆𝒔𝒕𝒂𝒓. 🌙
+❦
+𝑳𝒂 𝒖́𝒏𝒊𝒄𝒂 𝒒𝒖𝒆 𝒍𝒐𝒈𝒓𝒂 𝒄𝒖𝒓𝒂𝒓 𝒂𝒒𝒖𝒆𝒍𝒍𝒐 𝒒𝒖𝒆 𝒆𝒍 𝒕𝒊𝒆𝒎𝒑𝒐 ⏳
+𝒏𝒐 𝒑𝒖𝒅𝒐 𝒏𝒊 𝒑𝒐𝒓 𝒎𝒖𝒄𝒉𝒐 𝒔𝒂𝒏𝒂𝒓, 𝒄𝒐𝒏 𝒔𝒖 𝒂𝒎𝒐𝒓 💗
+𝒄𝒂𝒓𝒊ñ𝒐 𝒚 𝒄𝒐𝒎𝒑𝒓𝒆𝒏𝒔𝒊ó𝒏 𝒑𝒐𝒒𝒖𝒊𝒕𝒐 𝒂 𝒑𝒐𝒒𝒖𝒊𝒕𝒐.
+𝑳𝒂𝒔 𝒉𝒆𝒓𝒊𝒅𝒂𝒔 𝒅𝒆𝒍 𝒑𝒂𝒔𝒂𝒅𝒐 𝒒𝒖𝒆 𝒑𝒐𝒓 𝒎𝒖𝒄𝒉𝒐 𝒕𝒊𝒆𝒎𝒑𝒐
+𝒎𝒆 𝒂𝒕𝒐𝒓𝒎𝒆𝒏𝒕ó 𝒍𝒂𝒔 𝒄𝒆𝒓𝒓ó 🩹
+𝒆𝒔 𝒂𝒍𝒈𝒐 𝒒𝒖𝒆 𝒉𝒂𝒔𝒕𝒂 𝒆𝒍 𝒅í𝒂
+𝒅𝒆 𝒉𝒐𝒚 𝒏𝒐 𝒕𝒊𝒆𝒏𝒆 𝒖𝒏𝒂 𝒄𝒊𝒆𝒏𝒕í𝒇𝒊𝒄𝒂 𝒄𝒐𝒎𝒑𝒓𝒆𝒏𝒔𝒊ó𝒏. 🧠✨
+☾ ❦ ☾
+𝑪𝒐𝒏 𝒄𝒂𝒅𝒂 𝒅í𝒂 𝒒𝒖𝒆 𝒑𝒂𝒔𝒂 𝒊𝒏𝒆𝒗𝒊𝒕𝒂𝒃𝒍𝒆𝒎𝒆𝒏𝒕𝒆 🌅
+𝒎𝒆 𝒆𝒏𝒂𝒎𝒐𝒓𝒐 𝒎á𝒔, 𝒆𝒔 𝒂𝒒𝒖𝒆𝒍𝒍𝒐 𝒊𝒏𝒆𝒗𝒊𝒕𝒂𝒃𝒍𝒆 💞
+𝒒𝒖𝒆 𝒏𝒐 𝒔𝒆 𝒑𝒖𝒆𝒅𝒆 𝒅𝒆𝒋𝒂𝒓 𝒎𝒂𝒓𝒄𝒉𝒂𝒓 𝒚 𝒔𝒊𝒏𝒄𝒆𝒓𝒂𝒎𝒆𝒏𝒕𝒆
+𝒕𝒂𝒎𝒑𝒐𝒄𝒐 𝒒𝒖𝒊𝒆𝒓𝒐 𝒒𝒖𝒆 𝒅𝒆 𝒎𝒊 𝒗𝒊𝒅𝒂 𝒔𝒆 𝒗𝒂𝒍𝒍𝒂 𝒂 𝒊𝒓
+𝒐 𝒎𝒆 𝒗𝒂𝒍𝒍𝒂 𝒂 𝒅𝒆𝒋𝒂𝒓.
+𝑳𝒂 𝒂𝒎𝒐 𝒚 𝒂𝒉𝒐𝒓𝒂 𝒗𝒐𝒚 𝒂 𝒆𝒙𝒂𝒈𝒆𝒓𝒂𝒓 ❤️
+𝒑𝒐𝒓𝒒𝒖𝒆 𝒍𝒂 𝒂𝒎𝒐 𝒕𝒂𝒏𝒕𝒐 𝒒𝒖𝒆 𝒆𝒍 𝒖𝒏𝒊𝒗𝒆𝒓𝒔𝒐 🌌
+𝒖𝒏 𝒑𝒐𝒄𝒐 𝒅𝒆 𝒄𝒆𝒍𝒐𝒔 𝒆𝒎𝒑𝒆𝒛ó 𝒂 𝒂𝒈𝒂𝒓𝒓𝒂𝒓. ✨
+❦
+𝑳𝒂 𝒂𝒎𝒐 𝒄𝒐𝒏 𝒆𝒍 𝒂𝒍𝒎𝒂 🫀
+𝒄𝒐𝒏 𝒆𝒍 𝒕𝒊𝒆𝒎𝒑𝒐 ⏳
+𝒚 𝒆𝒍 𝒄𝒐𝒏𝒔𝒕𝒂𝒏𝒕𝒆 𝒄𝒓𝒆𝒄𝒊𝒎𝒊𝒆𝒏𝒕𝒐 𝒅𝒆 𝒍𝒂 𝒓𝒆𝒂𝒍𝒊𝒅𝒂𝒅 🌍
+𝑳𝒂 𝒂𝒎𝒐 𝒄𝒐𝒏 𝒆𝒍 𝒂𝒍𝒎𝒂 𝒑𝒐𝒓𝒒𝒖𝒆 𝒆𝒍 𝒅í𝒂 𝒒𝒖𝒆 𝒅𝒆 𝒆𝒔𝒕𝒆 𝒎𝒖𝒏𝒅𝒐
+𝒎𝒆 𝒕𝒐𝒒𝒖𝒆 𝒎𝒂𝒓𝒄𝒉𝒂𝒓 ⚜️
+𝒎𝒊 𝒂𝒍𝒎𝒂 𝒍𝒂 𝒗𝒂 𝒂 𝒔𝒆𝒈𝒖𝒊𝒓
+𝒆𝒍𝒊𝒈𝒊𝒆𝒏𝒅𝒐 𝒔𝒊𝒏 𝒑𝒆𝒏𝒔𝒂𝒓 🤍
+𝑳𝒂 𝒂𝒎𝒐 𝒄𝒐𝒏 𝒆𝒍 𝒕𝒊𝒆𝒎𝒑𝒐 𝒑𝒐𝒓𝒒𝒖𝒆 𝒓𝒆𝒍𝒂𝒕𝒊𝒗𝒂𝒎𝒆𝒏𝒕𝒆
+𝒂𝒖𝒏𝒒𝒖𝒆 𝒚𝒐 𝒅𝒆𝒋é 𝒅𝒆 𝒆𝒙𝒊𝒔𝒕𝒊𝒓
+𝒆𝒍 𝒕𝒊𝒆𝒎𝒑𝒐 𝒗𝒂 𝒂 𝒆𝒔𝒕𝒂𝒓 𝒊𝒈𝒖𝒂𝒍 ⏳✨
+𝒀 𝒍𝒂 𝒂𝒎𝒐 𝒄𝒐𝒏 𝒆𝒍 𝒄𝒐𝒏𝒔𝒕𝒂𝒏𝒕𝒆 𝒄𝒓𝒆𝒄𝒊𝒎𝒊𝒆𝒏𝒕𝒐
+𝒅𝒆 𝒍𝒂 𝒓𝒆𝒂𝒍𝒊𝒅𝒂𝒅 🌎
+𝒑𝒐𝒓 𝒄𝒂𝒅𝒂 𝒒𝒖𝒆 𝒑𝒂𝒔𝒂
+𝒎𝒊 𝒂𝒎𝒐𝒓 𝒄𝒓𝒆𝒄𝒆 𝒚 𝒄𝒓𝒆𝒄𝒆 𝒄𝒂𝒅𝒂 𝒗𝒆𝒛 𝒎á𝒔 🌱❤️
+𝒂 𝒍𝒂 𝒑𝒂𝒓 𝒅𝒆 𝒆𝒔𝒕𝒂 𝒓𝒆𝒂𝒍𝒊𝒅𝒂𝒅
+☾ ❦ ☾
+𝑬𝒏 𝒔𝒊𝒎𝒑𝒍𝒆𝒔 𝒑𝒂𝒍𝒂𝒃𝒓𝒂𝒔, 𝒈𝒓𝒂𝒄𝒊𝒂𝒔 𝒑𝒐𝒓 𝒂 𝒎𝒊 𝒗𝒊𝒅𝒂 𝒍𝒍𝒆𝒈𝒂𝒓 🌹
+𝒀 𝒕𝒆 𝒑𝒊𝒅𝒐, 𝒎𝒊 𝒂𝒎𝒐𝒓, 𝒒𝒖𝒆 𝒂𝒖𝒏𝒒𝒖𝒆 𝒍𝒂 𝒗𝒊𝒅𝒂, 𝒆𝒍 𝒕𝒊𝒆𝒎𝒑𝒐
+𝒐 𝒍𝒂 𝒔𝒊𝒕𝒖𝒂𝒄𝒊ó𝒏 𝒔𝒆 𝒍𝒍𝒆𝒈𝒖𝒆 𝒂 𝒄𝒐𝒎𝒑𝒍𝒊𝒄𝒂𝒓 🌧️
+𝒂𝒈𝒂𝒓𝒓𝒂 𝒎𝒊 𝒎𝒂𝒏𝒐 🤝
+𝒚 𝒆𝒏𝒕𝒓𝒆 𝒍𝒐𝒔 𝒅𝒐𝒔 𝒆𝒏𝒄𝒐𝒏𝒕𝒓𝒆𝒎𝒐𝒔 𝒍𝒂 𝒇𝒐𝒓𝒎𝒂
+𝒅𝒆 𝒕𝒐𝒅𝒐 𝒑𝒐𝒅𝒆𝒓 𝒔𝒖𝒑𝒆𝒓𝒂𝒓 🛤️
+𝑷𝒐𝒓𝒒𝒖𝒆 𝒔𝒊 𝒂𝒍𝒈𝒐 𝒕𝒆𝒏𝒈𝒐 𝒄𝒍𝒂𝒓𝒐
+𝒚 𝒋𝒂𝒎á𝒔 𝒍𝒐 𝒗𝒐𝒚 𝒂 𝒏𝒆𝒈𝒂𝒓,
+𝒆𝒔 𝒒𝒖𝒆 𝒆𝒏𝒕𝒓𝒆 𝒎𝒊𝒍𝒍𝒐𝒏𝒆𝒔 𝒅𝒆 𝒅𝒆𝒔𝒕𝒊𝒏𝒐𝒔 🌌
+✧ 𝒚𝒐 𝒕𝒆 𝒗𝒐𝒍𝒗𝒆𝒓í𝒂 𝒂 𝒆𝒏𝒄𝒐𝒏𝒕𝒓𝒂𝒓 ✧ 💫
+𝑺𝒊 𝒆𝒍 𝒖𝒏𝒊𝒗𝒆𝒓𝒔𝒐 𝒎𝒊𝒍 𝒗𝒆𝒄𝒆𝒔
+𝒍𝒂 𝒉𝒊𝒔𝒕𝒐𝒓𝒊𝒂 𝒒𝒖𝒊𝒔𝒊𝒆𝒓𝒂 𝒆𝒎𝒑𝒆𝒛𝒂𝒓 🌠
+𝒎𝒊𝒍 𝒗𝒆𝒄𝒆𝒔 𝒗𝒐𝒍𝒗𝒆𝒓í𝒂 𝒂 𝒆𝒍𝒆𝒈𝒊𝒓𝒕𝒆
+✧ 𝒔𝒊𝒏 𝒅𝒖𝒅𝒂𝒓 𝒚 𝒔𝒊𝒏 𝒎𝒊𝒓𝒂𝒓 𝒂𝒕𝒓á𝒔 ✧ ❤️
+𝑷𝒐𝒓𝒒𝒖𝒆 𝒉𝒂𝒚 𝒂𝒎𝒐𝒓𝒆𝒔 𝒒𝒖𝒆 𝒍𝒍𝒆𝒈𝒂𝒏 💞
+𝒚 𝒐𝒕𝒓𝒐𝒔 𝒒𝒖𝒆 𝒔𝒊𝒎𝒑𝒍𝒆𝒎𝒆𝒏𝒕𝒆 𝒕𝒆𝒏í𝒂𝒏 𝒒𝒖𝒆 𝒑𝒂𝒔𝒂𝒓
+𝒀 𝒆𝒍 𝒎í𝒐 𝒄𝒐𝒏𝒕𝒊𝒈𝒐 𝒆𝒔 𝒅𝒆 𝒆𝒔𝒐𝒔
+𝒒𝒖𝒆 𝒏𝒊 𝒆𝒍 𝒕𝒊𝒆𝒎𝒑𝒐 ⏳
+𝒏𝒊 𝒍𝒂 𝒗𝒊𝒅𝒂 🌍
+𝒏𝒊 𝒆𝒍 𝒎𝒊𝒔𝒎𝒐 𝒖𝒏𝒊𝒗𝒆𝒓𝒔𝒐 🌌
+𓆩♡𓆪 𝒑𝒐𝒅𝒓á𝒏 𝒋𝒂𝒎á𝒔 𝒔𝒆𝒑𝒂𝒓𝒂𝒓 𓆩♡𓆪
+☾ ✧ ❦ ✧ ☾
+<br><br>
+╔═══ஓ๑♡๑ஓ═══╗
+✧ 𝓔𝓵𝓵𝓪 𝓮𝓼 𝓵𝓪 𝓲𝓷𝓭𝓲𝓬𝓪𝓭𝓪 ✧
+╚═══ஓ๑♡๑ஓ═══╝
+☾ ❦ ☾
+𝑬𝒔 𝒖𝒏𝒂 𝒑𝒓𝒆𝒈𝒖𝒏𝒕𝒂 𝒒𝒖𝒆 𝒎𝒆 𝒉𝒂𝒈𝒐 𝒂 𝒅𝒊𝒂𝒓𝒊𝒐,
+𝒅𝒆𝒔𝒅𝒆 𝒆𝒍 𝒅í𝒂 𝒆𝒏 𝒒𝒖𝒆 𝒆𝒏𝒕𝒓𝒂𝒔𝒕𝒆 𝒆𝒏 𝒎𝒊 𝒆𝒔𝒄𝒆𝒏𝒂𝒓𝒊𝒐.
+𝑷𝒐𝒓𝒒𝒖𝒆 𝒂𝒍 𝒗𝒆𝒓𝒕𝒆 𝒚 𝒑𝒐𝒅𝒆𝒓𝒕𝒆 𝒉𝒂𝒃𝒍𝒂𝒓,
+𝒔𝒆𝒏𝒕í 𝒖𝒏𝒂 𝒍𝒖𝒛 𝒚 𝒖𝒏𝒂 𝒑𝒂𝒛 𝒅𝒊𝒇í𝒄𝒊𝒍 𝒅𝒆 𝒆𝒙𝒑𝒍𝒊𝒄𝒂𝒓.
+𝑴𝒆 𝒆𝒔𝒄𝒖𝒄𝒉𝒂𝒔𝒕𝒆 𝒆𝒏 𝒔𝒊𝒍𝒆𝒏𝒄𝒊𝒐, 𝒔𝒊𝒏 𝒋𝒖𝒛𝒈𝒂𝒓,
+𝒎𝒆 𝒂𝒄𝒐𝒎𝒑𝒂ñ𝒂𝒔𝒕𝒆 𝒔𝒊𝒏 𝒑𝒓𝒆𝒈𝒖𝒏𝒕𝒂𝒓,
+𝒚 𝒄𝒐𝒏 𝒕𝒆𝒓𝒏𝒖𝒓𝒂, 𝒑𝒂𝒄𝒊𝒆𝒏𝒄𝒊𝒂 𝒚 𝒄𝒂𝒍𝒐𝒓,
+𝒇𝒖𝒊𝒔𝒕𝒆 𝒔𝒂𝒏𝒂𝒏𝒅𝒐 𝒎𝒊 𝒉𝒆𝒓𝒊𝒅𝒂 𝒚 𝒎𝒊 𝒅𝒐𝒍𝒐𝒓.
+𝑨𝒑𝒂𝒓𝒆𝒄𝒊𝒔𝒕𝒆 𝒆𝒏 𝒎𝒊 𝒑𝒖𝒏𝒕𝒐 𝒎á𝒔 𝒃𝒂𝒋𝒐,
+𝒄𝒖𝒂𝒏𝒅𝒐 𝒍𝒂 𝒎𝒆𝒏𝒕𝒆 𝒎𝒆 𝒍𝒍𝒆𝒗ó 𝒂𝒍 𝒄𝒂𝒓𝒂𝒋𝒐,
+𝒅𝒐𝒏𝒅𝒆 𝒍𝒂 𝒔𝒐𝒎𝒃𝒓𝒂 𝒏𝒐 𝒅𝒂𝒃𝒂 𝒓𝒂𝒛ó𝒏
+𝒚 𝒈𝒐𝒍𝒑𝒆𝒂𝒃𝒂 𝒔𝒊𝒏 𝒑𝒊𝒆𝒅𝒂𝒅 𝒎𝒊 𝒎𝒆𝒏𝒕𝒆 𝒚 𝒄𝒐𝒓𝒂𝒛ó𝒏.
+𝑳𝒍𝒆𝒈𝒂𝒔𝒕𝒆 𝒕ú, 𝒃𝒓𝒊𝒍𝒍𝒂𝒏𝒅𝒐 𝒔𝒊𝒏 𝒑𝒆𝒅𝒊𝒓,
+𝒄𝒐𝒏 𝒆𝒔𝒑𝒆𝒓𝒂𝒏𝒛𝒂 𝒒𝒖𝒆 𝒎𝒆 𝒆𝒏𝒔𝒆ñó 𝒂 𝒔𝒆𝒈𝒖𝒊𝒓,
+𝒕𝒓𝒂𝒚𝒆𝒏𝒅𝒐 𝒄𝒂𝒍𝒎𝒂, 𝒇𝒆 𝒚 𝒕𝒓𝒂𝒏𝒒𝒖𝒊𝒍𝒊𝒅𝒂𝒅,
+𝒕𝒐𝒅𝒐 𝒍𝒐 𝒒𝒖𝒆 𝒃𝒖𝒔𝒒𝒖é 𝒆𝒏 𝒍𝒂 𝒐𝒔𝒄𝒖𝒓𝒊𝒅𝒂𝒅.
+𝑻𝒆 𝒂𝒈𝒓𝒂𝒅𝒆𝒛𝒄𝒐…
+𝒑𝒐𝒓 𝒏𝒐 𝒋𝒖𝒛𝒈𝒂𝒓𝒎𝒆, 𝒑𝒐𝒓 𝒏𝒐 𝒄𝒓𝒊𝒕𝒊𝒄𝒂𝒓𝒎𝒆,
+𝒑𝒆𝒓𝒐 𝒔𝒐𝒃𝒓𝒆 𝒕𝒐𝒅𝒐 𝒑𝒐𝒓 𝒕𝒖 𝒎𝒂𝒏𝒐 𝒄á𝒍𝒊𝒅𝒂 𝒚 𝒔𝒖𝒂𝒗𝒆
+𝒒𝒖𝒆 𝒎𝒆 𝒅𝒊𝒐 𝒍𝒂 𝒇𝒖𝒆𝒓𝒛𝒂 𝒑𝒂𝒓𝒂 𝒍𝒆𝒗𝒂𝒏𝒕𝒂𝒓𝒎𝒆…
+𝒀 𝒆𝒏 𝒆𝒔𝒕𝒆 𝒎𝒆𝒔 𝒒𝒖𝒆 𝒑𝒂𝒔𝒂𝒎𝒐𝒔 𝒋𝒖𝒏𝒕𝒐𝒔 💞
+𝒆𝒏𝒕𝒊𝒆𝒏𝒅𝒐 𝒒𝒖𝒆 𝒍𝒐 𝒏𝒖𝒆𝒔𝒕𝒓𝒐 𝒏𝒐 𝒆𝒔 𝒄𝒐𝒏𝒔𝒖𝒎𝒐 𝒏𝒊 𝒊𝒏𝒔𝒕𝒂𝒏𝒕𝒆,
+𝒆𝒔 𝒂𝒍𝒈𝒐 𝒒𝒖𝒆 𝒄𝒓𝒆𝒄𝒆 𝒍𝒆𝒏𝒕𝒐, 𝒑𝒆𝒓𝒐 𝒇𝒖𝒆𝒓𝒕𝒆 𝒚 𝒄𝒐𝒏𝒔𝒕𝒂𝒏𝒕𝒆.
+𝒀 𝒔𝒊 𝒆𝒍 𝒅𝒆𝒔𝒕𝒊𝒏𝒐 𝒏𝒐𝒔 𝒗𝒖𝒆𝒍𝒗𝒆 𝒂 𝒑𝒓𝒐𝒃𝒂𝒓 🌌
+𝒒𝒖𝒊𝒆𝒓𝒐 𝒒𝒖𝒆 𝒏𝒐 𝒍𝒐 𝒅𝒖𝒅𝒆𝒔 𝒏𝒊 𝒖𝒏 𝒊𝒏𝒔𝒕𝒂𝒏𝒕𝒆:
+𝒔𝒊𝒈𝒖𝒆𝒔 𝒔𝒊𝒆𝒏𝒅𝒐 𝒕ú, 𝒍𝒂 𝒒𝒖𝒆 𝒆𝒍 𝒂𝒍𝒎𝒂 𝒆𝒍𝒊𝒈𝒆 𝒅𝒆 𝒗𝒆𝒓𝒅𝒂𝒅,
+𝒍𝒂 𝒒𝒖𝒆 𝒒𝒖𝒊𝒆𝒓𝒐 𝒉𝒐𝒚, 𝒎𝒂ñ𝒂𝒏𝒂… 𝒚 𝒆𝒏 𝒍𝒐𝒔 𝒏𝒖𝒏𝒄𝒂𝒔 𝒅𝒆 𝒍𝒐𝒔 𝒏𝒖𝒏𝒄𝒂𝒔. 🤍✨
+<section>
+
+<div class="contenedor-img">
+    <img src="img1.jpg" class="activa">
+    <img src="img2.jpg">
+    <img src="img3.jpg">
+    <img src="img4.jpg">
+    <img src="img5.jpg">
+    <img src="img6.jpg">
+</div>
+
+<button onclick="anterior()">⬅</button>
+<button onclick="siguiente()">➡</button>
+
+</section>
+
+<section style="padding:40px;">
+    <p>nunca me dejes por favor…</p>
+
+    <button id="btnNo" onmouseover="escapar()">sí, te voy a dejar 😈</button>
+    <button onclick="aceptar()">no te voy a dejar jamás MY PRETTY BOY</button>
+</section>
+
+<script>
+// 🎧 MÚSICA
+let musicaIniciada = false;
+
+document.addEventListener("click", () => {
+    if (!musicaIniciada) {
+        const audio = document.getElementById("musica");
+        audio.volume = 0.3;
+        audio.play();
+        musicaIniciada = true;
+    }
+});
+
+// 💖 corazones
+function crearCorazon() {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (Math.random()*20+10)+"px";
+    document.getElementById("hearts").appendChild(heart);
+
+    setTimeout(()=>heart.remove(),6000);
+}
+setInterval(crearCorazon,300);
+
+// 📖 galería
+let index = 0;
+const imagenes = document.querySelectorAll(".contenedor-img img");
+
+function mostrar(i){
+    imagenes.forEach(img=>img.classList.remove("activa"));
+    imagenes[i].classList.add("activa");
+}
+
+function siguiente(){
+    index = (index+1)%imagenes.length;
+    mostrar(index);
+}
+
+function anterior(){
+    index = (index-1+imagenes.length)%imagenes.length;
+    mostrar(index);
+}
+
+// 😈 botón
+function escapar(){
+    const btn = document.getElementById("btnNo");
+    btn.style.position = "absolute";
+    btn.style.left = Math.random()*window.innerWidth*0.8+"px";
+    btn.style.top = Math.random()*window.innerHeight*0.8+"px";
+}
+
+function aceptar(){
+    window.location.href = "universo.html";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Universo</title>
+
+<style>
+body {
+    margin: 0;
+    overflow: hidden;
+    background: black;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.stars {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: black;
+}
+
+.stars::after {
+    content: "";
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background: white;
+    box-shadow:
+        50px 80px white, 120px 200px white, 300px 400px white,
+        600px 100px white, 800px 300px white, 1000px 500px white,
+        200px 600px white, 400px 700px white, 900px 200px white,
+        700px 600px white, 1100px 300px white, 1300px 500px white,
+        150px 350px white, 350px 150px white, 750px 450px white,
+        950px 650px white, 1150px 750px white;
+}
+
+.blackhole {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 170px;
+    height: 170px;
+    transform: translate(-50%, -50%);
+    filter: drop-shadow(0 0 25px #00cfff);
+    z-index: 5;
+}
+
+.blackhole::before,
+.blackhole::after {
+    content: "";
+    position: absolute;
+    width: 85px;
+    height: 140px;
+    background: black;
+    border: 2px solid white;
+    border-radius: 85px 85px 0 0;
+}
+
+.blackhole::before {
+    left: 85px;
+    transform: rotate(-45deg);
+    transform-origin: 0 100%;
+}
+
+.blackhole::after {
+    left: 0;
+    transform: rotate(45deg);
+    transform-origin: 100% 100%;
+}
+
+.scene {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+}
+
+.heart-wrapper {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform-style: preserve-3d;
+}
+
+.heart {
+    width: 150px;
+    text-align: center;
+    color: #ff80df;
+    font-size: 13px;
+    backface-visibility: hidden;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🎧 MÚSICA (CORREGIDA) -->
+<audio id="musica" src="musica.mp3" loop></audio>
+
+<div class="stars"></div>
+<div class="blackhole"></div>
+<div class="scene" id="scene"></div>
+
+<script>
+const scene = document.getElementById("scene");
+
+/* 🎧 MÚSICA MEJORADA */
+const audio = document.getElementById("musica");
+audio.volume = 0.3;
+
+window.addEventListener("load", () => {
+    const playPromise = audio.play();
+
+    if (playPromise !== undefined) {
+        playPromise.catch(() => {
+            document.addEventListener("click", () => {
+                audio.play();
+            }, { once: true });
+        });
+    }
+});
+
+/* 💖 GALAXIA */
+let heartsData = [];
+
+for (let i = 0; i < 100; i++) {
+
+    const wrapper = document.createElement("div");
+    wrapper.classList.add("heart-wrapper");
+
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+
+    heart.innerHTML = "💖<br>TE AMO MUCHO<br>MY DARLING QUEEN💙🥺";
+
+    const radius = 250 + Math.random() * 350;
+
+    const theta = Math.random() * 2 * Math.PI;
+    const phi = Math.acos((Math.random() * 2) - 1);
+
+    const x = radius * Math.sin(phi) * Math.cos(theta);
+    const y = radius * Math.sin(phi) * Math.sin(theta);
+    const z = radius * Math.cos(phi);
+
+    heartsData.push({wrapper, heart, x, y, z});
+
+    wrapper.appendChild(heart);
+    scene.appendChild(wrapper);
+}
+
+/* 🖱️ CONTROL */
+let isDragging = false;
+let lastX, lastY;
+let rotX = 0;
+let rotY = 0;
+
+document.addEventListener("mousedown", (e) => {
+    isDragging = true;
+    lastX = e.clientX;
+    lastY = e.clientY;
+});
+
+document.addEventListener("mouseup", () => {
+    isDragging = false;
+});
+
+document.addEventListener("mousemove", (e) => {
+    if (!isDragging) return;
+
+    let dx = e.clientX - lastX;
+    let dy = e.clientY - lastY;
+
+    rotY += dx * 0.3;
+    rotX -= dy * 0.3;
+
+    lastX = e.clientX;
+    lastY = e.clientY;
+});
+
+/* 🌌 GIRO AUTOMÁTICO */
+function autoRotate() {
+    if (!isDragging) {
+        rotY += 0.08;
+        rotX += 0.02;
+    }
+
+    if (rotY > 360) rotY -= 360;
+    if (rotX > 360) rotX -= 360;
+}
+
+/* 💬 ACTUALIZAR */
+function actualizar() {
+    heartsData.forEach(h => {
+
+        h.wrapper.style.transform = `
+            translate3d(${h.x}px, ${h.y}px, ${h.z}px)
+        `;
+
+        const depth = h.z;
+        const opacity = (depth + 600) / 1200;
+        h.heart.style.opacity = opacity;
+
+        h.heart.style.transform = `
+            rotateX(${-rotX}deg)
+            rotateY(${-rotY}deg)
+        `;
+    });
+
+    scene.style.transform = `rotateX(${rotX}deg) rotateY(${rotY}deg)`;
+}
+
+/* 🔁 LOOP */
+function loop() {
+    autoRotate();
+    actualizar();
+    requestAnimationFrame(loop);
+}
+
+loop();
+</script>
+
+</body>
+</html>
